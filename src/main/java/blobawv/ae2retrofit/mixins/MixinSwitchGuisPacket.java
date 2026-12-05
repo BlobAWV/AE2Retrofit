@@ -23,7 +23,6 @@ public abstract class MixinSwitchGuisPacket {
         if (!ModCompat.FLUIDCRAFT_PRESENT) {
             return original;
         }
-        // All AE2FC-touching logic lives in SwitchGuisHelper (client-only, loaded lazily).
         return blobawv.ae2retrofit.client.SwitchGuisHelper.redirectSwitchGui(original);
     }
 }

@@ -36,8 +36,6 @@ public class ExtendedInterfaceBlock extends AEBaseTileBlock<ExtendedInterfaceTil
 
     public ExtendedInterfaceBlock() {
         super(AEBaseBlock.defaultProps(Material.IRON));
-        // The block definition is wired in ExtendedRegistryHandler once the
-        // TileEntityType has been registered. (See onRegisterTileEntities.)
     }
 
     @Override

@@ -35,16 +35,13 @@ public class GuiExtendedItemDualInterface extends ExtendedInterfaceScreen<Extend
 
         ItemRenderer itemRender = Minecraft.getInstance().getItemRenderer();
 
-        // Fluid switch tab
         ItemStack fluidIcon = Api.instance().definitions().blocks().fluidIface().maybeStack(1).orElse(ItemStack.EMPTY);
         this.widgets.add("switchInterface", new TabButton(fluidIcon, fluidIcon.getDisplayName(), itemRender, btn ->
                 NetworkHandler.instance().sendToServer(new SwitchGuisPacket(ContainerFluidDualInterface.TYPE))));
 
-        // Priority tab (replaces addOpenPriorityButton)
         this.widgets.add("priorityBtn", new TabButton(Icon.WRENCH, GuiText.Priority.text(), itemRender, btn ->
                 NetworkHandler.instance().sendToServer(new SwitchGuisPacket(ContainerFCPriority.TYPE))));
 
-        // Fluid config toggles
         this.fluidPacketBtn = new FCToggleButton(btn -> {
             FCToggleButton b = (FCToggleButton) btn;
             NetworkManager.netHandler.sendToServer(new CPacketFluidCraftBtns("fluidPacket", b.getActive() == 1));

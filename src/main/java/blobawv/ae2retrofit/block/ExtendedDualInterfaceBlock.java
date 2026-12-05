@@ -37,7 +37,6 @@ public class ExtendedDualInterfaceBlock extends AEBaseTileBlock<TileExtendedDual
 
     public ExtendedDualInterfaceBlock() {
         super(AEBaseBlock.defaultProps(Material.IRON));
-        // TE factory is wired in ExtendedRegistryHandler once TileExtendedDualInterface.TYPE exists.
     }
 
     @Override

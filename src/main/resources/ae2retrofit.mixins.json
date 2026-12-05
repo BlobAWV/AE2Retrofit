@@ -7,14 +7,20 @@
   "plugin": "blobawv.ae2retrofit.mixins.AE2RetrofitMixinPlugin",
   "mixins": [
     "MixinDualityInterface",
+    "MixinAEBaseTileBlock",
     "MixinAEBasePart",
     "MixinInterfaceTerminalContainer",
-    "MixinInvTrackerAccessor"
+    "MixinInvTrackerAccessor",
+    "MixinQuartzCuttingKnifeItem",
+    "MixinCraftingCPUCluster",
+    "MixinSlot"
   ],
   "client": [
     "MixinSwitchGuisPacket",
     "MixinGuiFCPriority",
-    "MixinInterfaceTerminalScreen"
+    "MixinInterfaceTerminalScreen",
+    "MixinCraftingCubeModel"
+
   ],
   "injectors": {
     "defaultRequire": 1

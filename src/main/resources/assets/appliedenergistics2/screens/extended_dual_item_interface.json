@@ -47,7 +47,7 @@
     }
   },
   "widgets": {
-    "switchInterface": { "left": 178, "top": 47 },
+    "switchInterface": { "left": 178, "top": 52 },
     "priorityBtn": { "left": 178, "top": 31 }
   }
 }

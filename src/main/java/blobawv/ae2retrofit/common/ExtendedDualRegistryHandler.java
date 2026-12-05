@@ -9,7 +9,6 @@ import net.minecraftforge.event.RegistryEvent;
 
 import appeng.block.AEBaseBlockItem;
 import appeng.api.config.Upgrades;
-import appeng.core.CreativeTab;
 import appeng.core.features.ActivityState;
 import appeng.core.features.BlockStackSrc;
 import appeng.tile.AEBaseTileEntity;

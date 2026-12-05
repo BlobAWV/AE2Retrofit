@@ -1,0 +1,4 @@
+{
+  "parent": "block/cube_all",
+  "textures": { "all": "ae2retrofit:blocks/mega_co_processor" }
+}

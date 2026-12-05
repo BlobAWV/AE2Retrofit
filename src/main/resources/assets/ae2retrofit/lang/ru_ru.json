@@ -1,11 +1,36 @@
 {
   "itemGroup.ae2retrofit": "AE2 retrofit",
+
   "block.ae2retrofit.extended_interface": "МЭ расширенный интерфейс",
+  "block.ae2retrofit.extended_dual_interface": "МЭ расширенный сдвоенный интерфейс",
+  "block.ae2retrofit.mega_co_processor": "8x блок обработки крафта",
+  "block.ae2retrofit.extended_drive": "МЭ расширенный накопитель",
+  "block.ae2retrofit.extended_molecular_assembler": "Расширенный молекулярный сборщик",
+  "block.ae2retrofit.requester": "МЭ запросчик",
+
   "gui.ae2retrofit.extended_interface": "МЭ расширенный интерфейс",
+  "gui.ae2retrofit.extended_dual_interface": "МЭ расширенный сдвоенный интерфейс",
+  "gui.ae2retrofit.rename_interface": "Переименовать МЭ интерфейс",
+  "gui.ae2retrofit.requester.on": "Активно",
+  "gui.ae2retrofit.requester.off": "Выключено",
+  "gui.ae2retrofit.batch": "Размер партии",
+  "gui.ae2retrofit.batch.desc": "Количество предметов, которые запрашиваются за раз.",
+  "gui.ae2retrofit.target": "Цель",
+  "gui.ae2retrofit.target.desc": "Количество предметов, которое должно поддерживаться в сети.",
+  "gui.ae2retrofit.status.off": "Статус: Выкл.",
+  "gui.ae2retrofit.status.off.desc": "Другие запросы обрабатываются в данный момент, этот запрос выключен, или у МЭ запросчика отсутствует энергия/канал.",
+  "gui.ae2retrofit.status.stuck": "Статус: Застрял",
+  "gui.ae2retrofit.status.stuck.desc": "Этот запрос не может быть выполнен, так как ингредиенты отсутствуют, шаблон неправильный, или все ЦП заняты. Если этот статус отображается уже долгое время, его смена может занять до 2 минут.",
+  "gui.ae2retrofit.status.processing": "Статус: Обрабатывается",
+  "gui.ae2retrofit.status.processing.desc": "Этот запрос находится в ЦП, МЭ запросчик ожидает его выполнения.",
+  "gui.ae2retrofit.status.done": "Статус: Готово",
+  "gui.ae2retrofit.status.done.desc": "Этот запрос полностью удовлетворён.",
+
   "item.ae2retrofit.extended_interface_upgrade": "Карта расширения интерфейса",
   "item.ae2retrofit.extended_interface_upgrade.tooltip": "Используйте на интерфейсе для расширения количества его слотов для шаблонов до 36",
   "item.ae2retrofit.extended_interface_part": "МЭ расширенный интерфейс",
-  "block.ae2retrofit.extended_dual_interface": "МЭ расширенный сдвоенный интерфейс",
   "item.ae2retrofit.extended_dual_interface_part": "МЭ расширенный сдвоенный интерфейс",
-  "gui.ae2retrofit.extended_dual_interface": "МЭ расширенный сдвоенный интерфейс"
+  "item.ae2retrofit.extended_drive_upgrade": "Карта расширения накопителя",
+  "item.ae2retrofit.extended_drive_upgrade.tooltip": "Используйте на накопителе для расширения количества его слотов для ячеек до 20",
+  "item.ae2retrofit.extended_molecular_assembler": "Расширенный молекулярный сборщик"
 }

@@ -1,11 +1,36 @@
 {
   "itemGroup.ae2retrofit": "AE2 retrofit",
+
   "block.ae2retrofit.extended_interface": "ME Extended Interface",
+  "block.ae2retrofit.extended_dual_interface": "ME Extended Dual Interface",
+  "block.ae2retrofit.mega_co_processor": "8x Crafting Co-Processing Unit",
+  "block.ae2retrofit.extended_drive": "ME Extended Drive",
+  "block.ae2retrofit.extended_molecular_assembler": "Extended Molecular Assembler",
+  "block.ae2retrofit.requester": "ME Requester",
+
   "gui.ae2retrofit.extended_interface": "ME Extended Interface",
+  "gui.ae2retrofit.extended_dual_interface": "ME Extended Interface",
+  "gui.ae2retrofit.rename_interface": "Rename ME Interface",
+  "gui.ae2retrofit.requester.on": "Enabled",
+  "gui.ae2retrofit.requester.off": "Disabled",
+  "gui.ae2retrofit.batch":"Batch Size",
+  "gui.ae2retrofit.batch.desc": "The amount to request per craft.",
+  "gui.ae2retrofit.target":"Target",
+  "gui.ae2retrofit.target.desc": "The amount to maintain in the network.",
+  "gui.ae2retrofit.status.off": "Status: Off",
+  "gui.ae2retrofit.status.off.desc": "There are other requests currently in processing, this request is turned off, or the me requester doesn't have power/channel.",
+  "gui.ae2retrofit.status.stuck": "Status: Stuck",
+  "gui.ae2retrofit.status.stuck.desc": "This request can't be completed, because the ingredients are missing, pattern is invalid, or all CPUs are busy. If this status is on for a long time, switching from it takes up to 2 minutes for me requester.",
+  "gui.ae2retrofit.status.processing": "Status: Processing",
+  "gui.ae2retrofit.status.processing.desc": "This request entered the CPU, the me requester is waiting for it to finish.",
+  "gui.ae2retrofit.status.done": "Status: Done",
+  "gui.ae2retrofit.status.done.desc": "This request is fulfilled.",
+
   "item.ae2retrofit.extended_interface_upgrade": "Extended Interface Upgrade",
   "item.ae2retrofit.extended_interface_upgrade.tooltip": "Use on an Interface to expand it to 36 pattern slots",
   "item.ae2retrofit.extended_interface_part": "ME Extended Interface",
-  "block.ae2retrofit.extended_dual_interface": "ME Extended Dual Interface",
   "item.ae2retrofit.extended_dual_interface_part": "ME Extended Dual Interface",
-  "gui.ae2retrofit.extended_dual_interface": "ME Extended Interface"
+  "item.ae2retrofit.extended_drive_upgrade": "ME Extended Drive Upgrade",
+  "item.ae2retrofit.extended_drive_upgrade.tooltip": "Use on a ME Drive to expand it to 20 cell slots",
+  "item.ae2retrofit.extended_molecular_assembler": "Extended Molecular Assembler"
 }

@@ -39,7 +39,6 @@ public abstract class MixinInterfaceTerminalScreen extends AEBaseScreen<Interfac
 
     @Unique private final Map<Long, Integer> ae2retrofit$slotCounts = new HashMap<>();
 
-    // Dummy ctor - Mixin never invokes this; the target's real ctor runs.
     private MixinInterfaceTerminalScreen() { super(null, null, null, null); }
 
     @Inject(method = "postInventoryUpdate", at = @At("HEAD"), remap = false)
@@ -118,11 +117,9 @@ public abstract class MixinInterfaceTerminalScreen extends AEBaseScreen<Interfac
     private void ae2retrofit$drawBG(MatrixStack ms, int offsetX, int offsetY, int mouseX, int mouseY,
                                     float partialTicks, CallbackInfo ci) {
         this.bindTexture("guis/interfaceterminal.png");
-        // HEADER_BBOX = (0, 0, 195, 17)
         this.blit(ms, offsetX, offsetY, 0, 0, 195, 17);
         final int scroll = scrollbar.getCurrentScroll();
         int currentY = offsetY + 17;
-        // FOOTER_BBOX = (0, 125, 195, 97)
         this.blit(ms, offsetX, currentY + numLines * 18, 0, 125, 195, 97);
         for (int i = 0; i < numLines; i++) {
             final boolean first = i == 0;

@@ -175,7 +175,7 @@ public class ItemExtendedInterfaceUpgrade extends Item {
             IPart p = cable.getPart(side);
             if (p != null && this.partReplacements.containsKey(p.getClass())) {
                 if (found != null) {
-                    return null; // More than one — ambiguous
+                    return null;
                 }
                 found = side;
             }
@@ -194,7 +194,7 @@ public class ItemExtendedInterfaceUpgrade extends Item {
     @OnlyIn(Dist.CLIENT)
     public void addInformation(ItemStack stack, @Nullable World worldIn, List<ITextComponent> tooltip,
                                ITooltipFlag flagIn) {
-        tooltip.add(new TranslationTextComponent("item.ae2retrofit.extended_interface_upgrade.tooltip")
+        tooltip.add(new TranslationTextComponent(stack.getTranslationKey() + ".tooltip")
                 .mergeStyle(TextFormatting.GRAY));
     }
 }

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "DCD",
+    "ABA"
+  ],
+  "key": {
+    "A": { "item": "appliedenergistics2:quartz_glass" },
+    "B": { "item": "appliedenergistics2:molecular_assembler" },
+    "C": { "item": "appliedenergistics2:singularity" },
+    "D": { "item": "appliedenergistics2:calculation_processor"}
+  },
+  "result": { "item": "ae2retrofit:extended_molecular_assembler", "count": 1 }
+}

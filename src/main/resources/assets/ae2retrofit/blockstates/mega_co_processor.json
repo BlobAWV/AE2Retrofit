@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "formed=false": { "model": "ae2retrofit:block/mega_co_processor" },
+    "formed=true":  { "model": "ae2retrofit:block/mega_co_processor_formed" }
+  }
+}

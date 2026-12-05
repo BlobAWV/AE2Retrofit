@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "ae2retrofit:extended_drive_upgrade"
+    },
+    {
+      "item": "appliedenergistics2:drive"
+    }
+  ],
+  "result": { "item": "ae2retrofit:extended_drive", "count": 1 }
+}

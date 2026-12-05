@@ -1,0 +1,14 @@
+{
+  "$schema": "schema.json",
+  "includes": ["common/common.json", "common/player_inventory.json"],
+  "background": {
+    "texture": "guis/renaming.png",
+    "srcRect": [0, 0, 176, 166]
+  },
+  "text": {
+    "dialog_title": {
+      "text": { "translate": "gui.ae2retrofit.rename_interface" },
+      "position": { "left": 8, "top": 6 }
+    }
+  }
+}

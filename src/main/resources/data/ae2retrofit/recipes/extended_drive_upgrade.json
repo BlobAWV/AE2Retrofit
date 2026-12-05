@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "DCD",
+    "ABA"
+  ],
+  "key": {
+    "A": { "item": "appliedenergistics2:quartz_glass" },
+    "B": { "item": "appliedenergistics2:logic_processor" },
+    "C": { "item": "appliedenergistics2:singularity" },
+    "D": { "item": "appliedenergistics2:calculation_processor"}
+  },
+  "result": { "item": "ae2retrofit:extended_drive_upgrade", "count": 1 }
+}

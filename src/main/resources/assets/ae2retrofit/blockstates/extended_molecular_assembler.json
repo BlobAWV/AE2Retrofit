@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "powered=false": { "model": "ae2retrofit:block/extended_molecular_assembler" },
+    "powered=true":  { "model": "ae2retrofit:block/extended_molecular_assembler" }
+  }
+}

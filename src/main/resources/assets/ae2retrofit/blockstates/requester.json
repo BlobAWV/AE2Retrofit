@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "facing=north,powered=false": { "model": "ae2retrofit:block/requester" },
+    "facing=north,powered=true":  { "model": "ae2retrofit:block/requester_active" },
+
+    "facing=south,powered=false": { "model": "ae2retrofit:block/requester", "y": 180 },
+    "facing=south,powered=true":  { "model": "ae2retrofit:block/requester_active", "y": 180 },
+
+    "facing=east,powered=false": { "model": "ae2retrofit:block/requester", "y": 90 },
+    "facing=east,powered=true":  { "model": "ae2retrofit:block/requester_active", "y": 90 },
+
+    "facing=west,powered=false": { "model": "ae2retrofit:block/requester", "y": 270 },
+    "facing=west,powered=true":  { "model": "ae2retrofit:block/requester_active", "y": 270 },
+
+    "facing=up,powered=false": { "model": "ae2retrofit:block/requester", "x": 270 },
+    "facing=up,powered=true":  { "model": "ae2retrofit:block/requester_active", "x": 270 },
+
+    "facing=down,powered=false": { "model": "ae2retrofit:block/requester", "x": 90 },
+    "facing=down,powered=true":  { "model": "ae2retrofit:block/requester_active", "x": 90 }
+  }
+}

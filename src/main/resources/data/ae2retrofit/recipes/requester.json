@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "DCE",
+    "AFA"
+  ],
+  "key": {
+    "A": { "item": "appliedenergistics2:fluix_block" },
+    "B": { "item": "appliedenergistics2:logic_processor" },
+    "C": { "item": "appliedenergistics2:singularity" },
+    "D": { "item": "appliedenergistics2:calculation_processor"},
+    "E": { "item": "appliedenergistics2:engineering_processor"},
+    "F": { "item": "appliedenergistics2:fluix_pearl"}
+  },
+  "result": { "item": "ae2retrofit:requester", "count": 1 }
+}

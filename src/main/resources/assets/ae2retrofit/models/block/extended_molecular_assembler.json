@@ -1,0 +1,7 @@
+{
+  "parent": "appliedenergistics2:block/molecular_assembler",
+  "textures": {
+    "particle": "ae2retrofit:blocks/extended_molecular_assembler",
+    "outside": "ae2retrofit:blocks/extended_molecular_assembler"
+  }
+}

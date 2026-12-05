@@ -1,0 +1,21 @@
+{
+  "$schema": "schema.json",
+  "includes": ["common/common.json", "common/player_inventory.json"],
+  "background": {
+    "texture": "guis/requester.png",
+    "srcRect": [0, 0, 176, 206]
+  },
+  "slots": {
+    "CONFIG": {
+      "left": 10,
+      "top": 20,
+      "grid": "VERTICAL"
+    }
+  },
+  "text": {
+    "dialog_title": {
+      "text": { "translate": "block.ae2retrofit.requester" },
+      "position": { "left": 8, "top": 6 }
+    }
+  }
+}

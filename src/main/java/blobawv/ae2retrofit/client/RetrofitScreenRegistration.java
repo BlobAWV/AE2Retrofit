@@ -2,6 +2,7 @@ package blobawv.ae2retrofit.client;
 
 import java.io.FileNotFoundException;
 
+import blobawv.ae2retrofit.container.*;
 import net.minecraft.client.gui.ScreenManager;
 import net.minecraft.entity.player.PlayerInventory;
 import net.minecraft.inventory.container.ContainerType;
@@ -15,7 +16,6 @@ import appeng.client.gui.style.StyleManager;
 import appeng.container.AEBaseContainer;
 
 import blobawv.ae2retrofit.ModCompat;
-import blobawv.ae2retrofit.container.ExtendedInterfaceContainer;
 
 @OnlyIn(Dist.CLIENT)
 public final class RetrofitScreenRegistration {
@@ -27,6 +27,15 @@ public final class RetrofitScreenRegistration {
                 ExtendedInterfaceScreen<ExtendedInterfaceContainer>::new,
                 "/screens/extended_interface.json");
 
+        register(RenameInterfaceContainer.TYPE,
+                RenameInterfaceScreen::new,
+                "/screens/rename_interface.json");
+
+        register(ExtendedDriveContainer.TYPE, ExtendedDriveScreen::new, "/screens/extended_drive.json");
+
+        register(ExtendedMolecularAssemblerContainer.TYPE, GuiExtendedMolecularAssembler::new, "/screens/extended_molecular_assembler.json");
+
+        register(RequesterContainer.TYPE, RequesterScreen::new, "/screens/requester.json");
         if (ModCompat.FLUIDCRAFT_PRESENT) {
             registerDual();
         }

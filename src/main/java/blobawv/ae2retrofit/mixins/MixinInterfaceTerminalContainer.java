@@ -136,7 +136,6 @@ public abstract class MixinInterfaceTerminalContainer {
         if (vanilla == InterfaceTileEntity.class) return ExtendedInterfaceTileEntity.class;
         if (vanilla == InterfacePart.class)       return ExtendedInterfacePart.class;
         if (!ModCompat.FLUIDCRAFT_PRESENT)        return null;
-        // Compare by name to avoid a compile-time link to AE2FC classes.
         final String name = vanilla.getName();
         if ("com.glodblock.github.common.tile.TileDualInterface".equals(name)) {
             return loadClass("blobawv.ae2retrofit.tile.TileExtendedDualInterface");

@@ -1,0 +1,6 @@
+{
+  "parent": "ae2retrofit:block/requester",
+  "textures": {
+    "face": "ae2retrofit:blocks/requester_active"
+  }
+}

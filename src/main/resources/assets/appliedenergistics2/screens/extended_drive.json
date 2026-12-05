@@ -1,0 +1,17 @@
+{
+  "$schema": "schema.json",
+  "includes": ["common/common.json", "common/player_inventory.json"],
+  "background": {
+    "texture": "guis/extended_drive.png",
+    "srcRect": [0, 0, 176, 213]
+  },
+  "text": {
+    "dialog_title": {
+      "text": { "translate": "block.ae2retrofit.extended_drive" },
+      "position": { "left": 8, "top": 6 }
+    }
+  },
+  "widgets": {
+    "openPriority": { "left": 154, "top": 0 }
+  }
+}

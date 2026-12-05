@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": { "item": "appliedenergistics2:crafting_accelerator" },
+    "B": { "item": "appliedenergistics2:singularity" }
+  },
+  "result": { "item": "ae2retrofit:mega_co_processor", "count": 1 }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "schema.json",
+  "includes": ["common/common.json", "common/player_inventory.json"],
+  "background": {
+    "texture": "guis/extended_molecular_assembler.png",
+    "srcRect": [0, 0, 176, 197]
+  },
+  "text": {
+    "dialog_title": {
+      "text": { "translate": "block.ae2retrofit.extended_molecular_assembler" },
+      "position": { "left": 8, "top": 6 }
+    }
+  },
+  "images": {
+    "progressBar": {
+      "texture": "guis/extended_molecular_assembler.png",
+      "srcRect": [148, 201, 6, 18]
+    }
+  },
+  "widgets": {
+    "pb0": { "left": 21, "top": 39 },
+    "pb1": { "left": 39, "top": 39 },
+    "pb2": { "left": 57, "top": 39 },
+    "pb3": { "left": 75, "top": 39 },
+    "pb4": { "left": 93, "top": 39 },
+    "pb5": { "left": 111, "top": 39 },
+    "pb6": { "left": 129, "top": 39 },
+    "pb7": { "left": 147, "top": 39 }
+  }
+}

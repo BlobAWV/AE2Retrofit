@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "facing=north": { "model": "ae2retrofit:block/extended_drive" },
+    "facing=south": { "model": "ae2retrofit:block/extended_drive", "y": 180 },
+    "facing=east":  { "model": "ae2retrofit:block/extended_drive", "y": 90 },
+    "facing=west":  { "model": "ae2retrofit:block/extended_drive", "y": 270 },
+
+    "facing=up,spin=0":   { "model": "ae2retrofit:block/extended_drive", "x": 90, "y": 0 },
+    "facing=up,spin=1":   { "model": "ae2retrofit:block/extended_drive", "x": 90, "y": 90 },
+    "facing=up,spin=2":   { "model": "ae2retrofit:block/extended_drive", "x": 90, "y": 180 },
+    "facing=up,spin=3":   { "model": "ae2retrofit:block/extended_drive", "x": 90, "y": 270 },
+
+    "facing=down,spin=0": { "model": "ae2retrofit:block/extended_drive", "x": 270, "y": 0 },
+    "facing=down,spin=1": { "model": "ae2retrofit:block/extended_drive", "x": 270, "y": 90 },
+    "facing=down,spin=2": { "model": "ae2retrofit:block/extended_drive", "x": 270, "y": 180 },
+    "facing=down,spin=3": { "model": "ae2retrofit:block/extended_drive", "x": 270, "y": 270 }
+  }
+}
